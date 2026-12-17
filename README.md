@@ -70,3 +70,19 @@ os-parallel-kmeans/
 ├── Makefile              # Build configuration
 └── README.md             # Project overview and documentation
 ```
+
+## Build and test
+
+On Linux or WSL with GCC, GNU Make and POSIX threads, run from the repository root:
+
+```sh
+make test
+make benchmark_synchronization
+./bin/benchmark_synchronization.exe
+```
+
+The Makefile currently builds module test executables; a complete integrated K-Means benchmark is a separate deliverable. Record compiler version, CPU, thread count, dataset size and repetitions before reporting speedups.
+
+## Contribution evidence
+
+Satyam Kumar's [synchronization implementation commit](https://github.com/satyam4896/os-parallel-kmeans/commit/2675d46387d7d3607721457d4d2378bea897fc92) includes phase barriers, thread-local accumulation, reduction, tests and a synchronization benchmark. Other modules are team contributions as listed above. This fork retains upstream collaboration history.
